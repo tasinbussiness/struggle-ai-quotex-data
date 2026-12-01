@@ -1,0 +1,134 @@
+{
+  "pair": "USD/IDR-OTC",
+  "market_type": "otc",
+  "last_updated": "2026-12-01 08:54:38",
+  "candles": [
+    {
+      "time": "06:40:00",
+      "timestamp": 1796085600,
+      "open": 18283.0,
+      "high": 18283.0,
+      "low": 18283.0,
+      "close": 18283.0,
+      "volume": 0
+    },
+    {
+      "time": "06:43:00",
+      "timestamp": 1796085780,
+      "open": 18283.0,
+      "high": 18283.0,
+      "low": 18283.0,
+      "close": 18283.0,
+      "volume": 0
+    },
+    {
+      "time": "06:46:00",
+      "timestamp": 1796085960,
+      "open": 18283.0,
+      "high": 18283.0,
+      "low": 18283.0,
+      "close": 18283.0,
+      "volume": 0
+    },
+    {
+      "time": "06:48:00",
+      "timestamp": 1796086080,
+      "open": 18283.0,
+      "high": 18283.0,
+      "low": 18283.0,
+      "close": 18283.0,
+      "volume": 0
+    },
+    {
+      "time": "06:50:00",
+      "timestamp": 1796086200,
+      "open": 18283.0,
+      "high": 18283.0,
+      "low": 18283.0,
+      "close": 18283.0,
+      "volume": 0
+    },
+    {
+      "time": "06:55:00",
+      "timestamp": 1796086500,
+      "open": 18283.0,
+      "high": 18283.0,
+      "low": 18283.0,
+      "close": 18283.0,
+      "volume": 0
+    },
+    {
+      "time": "06:59:00",
+      "timestamp": 1796086740,
+      "open": 18283.0,
+      "high": 18283.0,
+      "low": 18283.0,
+      "close": 18283.0,
+      "volume": 0
+    },
+    {
+      "time": "08:08:00",
+      "timestamp": 1796090880,
+      "open": 18283.0,
+      "high": 18283.0,
+      "low": 18283.0,
+      "close": 18283.0,
+      "volume": 0
+    },
+    {
+      "time": "08:18:00",
+      "timestamp": 1796091480,
+      "open": 18283.0,
+      "high": 18283.0,
+      "low": 18283.0,
+      "close": 18283.0,
+      "volume": 0
+    },
+    {
+      "time": "08:27:00",
+      "timestamp": 1796092020,
+      "open": 18283.0,
+      "high": 18283.0,
+      "low": 18283.0,
+      "close": 18283.0,
+      "volume": 0
+    },
+    {
+      "time": "08:34:00",
+      "timestamp": 1796092440,
+      "open": 18283.0,
+      "high": 18283.0,
+      "low": 18283.0,
+      "close": 18283.0,
+      "volume": 0
+    },
+    {
+      "time": "08:38:00",
+      "timestamp": 1796092680,
+      "open": 18283.0,
+      "high": 18283.0,
+      "low": 18283.0,
+      "close": 18283.0,
+      "volume": 0
+    },
+    {
+      "time": "08:45:00",
+      "timestamp": 1796093100,
+      "open": 18283.0,
+      "high": 18283.0,
+      "low": 18283.0,
+      "close": 18283.0,
+      "volume": 0
+    },
+    {
+      "time": "08:47:24",
+      "timestamp": 1796093244,
+      "open": 18283.0,
+      "high": 18283.0,
+      "low": 18283.0,
+      "close": 18283.0,
+      "volume": 0
+    }
+  ],
+  "note": "OTC simulated from real market data"
+}
