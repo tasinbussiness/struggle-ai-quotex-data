@@ -1,0 +1,26 @@
+{
+  "pair": "USD/BRL-OTC",
+  "market_type": "otc",
+  "last_updated": "2026-12-09 07:22:53",
+  "candles": [
+    {
+      "time": "06:04:00",
+      "timestamp": 1796774640,
+      "open": 5.718100070953369,
+      "high": 5.718100070953369,
+      "low": 5.718100070953369,
+      "close": 5.718100070953369,
+      "volume": 0
+    },
+    {
+      "time": "06:04:18",
+      "timestamp": 1796774658,
+      "open": 5.718100070953369,
+      "high": 5.718100070953369,
+      "low": 5.718100070953369,
+      "close": 5.718100070953369,
+      "volume": 0
+    }
+  ],
+  "note": "OTC simulated from real market data"
+}

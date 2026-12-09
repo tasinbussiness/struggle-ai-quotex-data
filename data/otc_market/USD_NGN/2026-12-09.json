@@ -1,0 +1,35 @@
+{
+  "pair": "USD/NGN-OTC",
+  "market_type": "otc",
+  "last_updated": "2026-12-09 07:22:54",
+  "candles": [
+    {
+      "time": "06:33:00",
+      "timestamp": 1796776380,
+      "open": 1359.0,
+      "high": 1359.0,
+      "low": 1359.0,
+      "close": 1359.0,
+      "volume": 0
+    },
+    {
+      "time": "06:38:00",
+      "timestamp": 1796776680,
+      "open": 1359.25,
+      "high": 1359.25,
+      "low": 1359.25,
+      "close": 1359.25,
+      "volume": 0
+    },
+    {
+      "time": "06:38:20",
+      "timestamp": 1796776700,
+      "open": 1359.25,
+      "high": 1359.25,
+      "low": 1359.25,
+      "close": 1359.25,
+      "volume": 0
+    }
+  ],
+  "note": "OTC simulated from real market data"
+}
