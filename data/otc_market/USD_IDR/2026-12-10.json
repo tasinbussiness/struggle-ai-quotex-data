@@ -1,0 +1,116 @@
+{
+  "pair": "USD/IDR-OTC",
+  "market_type": "otc",
+  "last_updated": "2026-12-10 10:08:35",
+  "candles": [
+    {
+      "time": "06:29:00",
+      "timestamp": 1796862540,
+      "open": 18288.0,
+      "high": 18288.0,
+      "low": 18288.0,
+      "close": 18288.0,
+      "volume": 0
+    },
+    {
+      "time": "07:15:00",
+      "timestamp": 1796865300,
+      "open": 18288.0,
+      "high": 18288.0,
+      "low": 18288.0,
+      "close": 18288.0,
+      "volume": 0
+    },
+    {
+      "time": "07:18:00",
+      "timestamp": 1796865480,
+      "open": 18288.0,
+      "high": 18288.0,
+      "low": 18288.0,
+      "close": 18288.0,
+      "volume": 0
+    },
+    {
+      "time": "07:28:00",
+      "timestamp": 1796866080,
+      "open": 18288.0,
+      "high": 18288.0,
+      "low": 18288.0,
+      "close": 18288.0,
+      "volume": 0
+    },
+    {
+      "time": "07:54:00",
+      "timestamp": 1796867640,
+      "open": 18288.0,
+      "high": 18288.0,
+      "low": 18288.0,
+      "close": 18288.0,
+      "volume": 0
+    },
+    {
+      "time": "08:46:00",
+      "timestamp": 1796870760,
+      "open": 18380.0,
+      "high": 18380.0,
+      "low": 18380.0,
+      "close": 18380.0,
+      "volume": 0
+    },
+    {
+      "time": "08:58:00",
+      "timestamp": 1796871480,
+      "open": 18288.0,
+      "high": 18288.0,
+      "low": 18288.0,
+      "close": 18288.0,
+      "volume": 0
+    },
+    {
+      "time": "09:14:00",
+      "timestamp": 1796872440,
+      "open": 18288.0,
+      "high": 18288.0,
+      "low": 18288.0,
+      "close": 18288.0,
+      "volume": 0
+    },
+    {
+      "time": "09:22:00",
+      "timestamp": 1796872920,
+      "open": 18288.0,
+      "high": 18288.0,
+      "low": 18288.0,
+      "close": 18288.0,
+      "volume": 0
+    },
+    {
+      "time": "09:30:00",
+      "timestamp": 1796873400,
+      "open": 18375.0,
+      "high": 18375.0,
+      "low": 18375.0,
+      "close": 18375.0,
+      "volume": 0
+    },
+    {
+      "time": "09:34:00",
+      "timestamp": 1796873640,
+      "open": 18380.0,
+      "high": 18380.0,
+      "low": 18380.0,
+      "close": 18380.0,
+      "volume": 0
+    },
+    {
+      "time": "10:02:49",
+      "timestamp": 1796875369,
+      "open": 18380.0,
+      "high": 18380.0,
+      "low": 18380.0,
+      "close": 18380.0,
+      "volume": 0
+    }
+  ],
+  "note": "OTC simulated from real market data"
+}
