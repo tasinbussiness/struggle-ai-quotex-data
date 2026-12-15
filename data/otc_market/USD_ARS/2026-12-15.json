@@ -1,0 +1,89 @@
+{
+  "pair": "USD/ARS-OTC",
+  "market_type": "otc",
+  "last_updated": "2026-12-15 13:57:46",
+  "candles": [
+    {
+      "time": "06:44:00",
+      "timestamp": 1797295440,
+      "open": 1628.0,
+      "high": 1628.0,
+      "low": 1628.0,
+      "close": 1628.0,
+      "volume": 0
+    },
+    {
+      "time": "09:07:00",
+      "timestamp": 1797304020,
+      "open": 1628.0,
+      "high": 1628.0,
+      "low": 1628.0,
+      "close": 1628.0,
+      "volume": 0
+    },
+    {
+      "time": "09:08:00",
+      "timestamp": 1797304080,
+      "open": 1628.0,
+      "high": 1628.0,
+      "low": 1628.0,
+      "close": 1628.0,
+      "volume": 0
+    },
+    {
+      "time": "09:21:00",
+      "timestamp": 1797304860,
+      "open": 1628.0,
+      "high": 1628.0,
+      "low": 1628.0,
+      "close": 1628.0,
+      "volume": 0
+    },
+    {
+      "time": "09:26:00",
+      "timestamp": 1797305160,
+      "open": 1628.0,
+      "high": 1628.0,
+      "low": 1628.0,
+      "close": 1628.0,
+      "volume": 0
+    },
+    {
+      "time": "09:38:00",
+      "timestamp": 1797305880,
+      "open": 1628.0,
+      "high": 1628.0,
+      "low": 1628.0,
+      "close": 1628.0,
+      "volume": 0
+    },
+    {
+      "time": "09:46:00",
+      "timestamp": 1797306360,
+      "open": 1628.0,
+      "high": 1628.0,
+      "low": 1628.0,
+      "close": 1628.0,
+      "volume": 0
+    },
+    {
+      "time": "09:48:00",
+      "timestamp": 1797306480,
+      "open": 1628.0,
+      "high": 1628.0,
+      "low": 1628.0,
+      "close": 1628.0,
+      "volume": 0
+    },
+    {
+      "time": "09:48:16",
+      "timestamp": 1797306496,
+      "open": 1628.0,
+      "high": 1628.0,
+      "low": 1628.0,
+      "close": 1628.0,
+      "volume": 0
+    }
+  ],
+  "note": "OTC simulated from real market data"
+}
