@@ -1,0 +1,89 @@
+{
+  "pair": "USD/COP-OTC",
+  "market_type": "otc",
+  "last_updated": "2026-12-16 09:38:09",
+  "candles": [
+    {
+      "time": "07:56:00",
+      "timestamp": 1797386160,
+      "open": 3490.75,
+      "high": 3490.75,
+      "low": 3490.75,
+      "close": 3490.75,
+      "volume": 0
+    },
+    {
+      "time": "08:02:00",
+      "timestamp": 1797386520,
+      "open": 3490.75,
+      "high": 3490.75,
+      "low": 3490.75,
+      "close": 3490.75,
+      "volume": 0
+    },
+    {
+      "time": "08:09:00",
+      "timestamp": 1797386940,
+      "open": 3490.75,
+      "high": 3490.75,
+      "low": 3490.75,
+      "close": 3490.75,
+      "volume": 0
+    },
+    {
+      "time": "09:01:00",
+      "timestamp": 1797390060,
+      "open": 3490.75,
+      "high": 3490.75,
+      "low": 3490.75,
+      "close": 3490.75,
+      "volume": 0
+    },
+    {
+      "time": "09:04:00",
+      "timestamp": 1797390240,
+      "open": 3490.75,
+      "high": 3490.75,
+      "low": 3490.75,
+      "close": 3490.75,
+      "volume": 0
+    },
+    {
+      "time": "09:11:00",
+      "timestamp": 1797390660,
+      "open": 3490.75,
+      "high": 3490.75,
+      "low": 3490.75,
+      "close": 3490.75,
+      "volume": 0
+    },
+    {
+      "time": "09:20:00",
+      "timestamp": 1797391200,
+      "open": 3490.75,
+      "high": 3490.75,
+      "low": 3490.75,
+      "close": 3490.75,
+      "volume": 0
+    },
+    {
+      "time": "09:23:00",
+      "timestamp": 1797391380,
+      "open": 3490.75,
+      "high": 3490.75,
+      "low": 3490.75,
+      "close": 3490.75,
+      "volume": 0
+    },
+    {
+      "time": "09:36:53",
+      "timestamp": 1797392213,
+      "open": 3490.75,
+      "high": 3490.75,
+      "low": 3490.75,
+      "close": 3490.75,
+      "volume": 0
+    }
+  ],
+  "note": "OTC simulated from real market data"
+}
