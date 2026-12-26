@@ -1,7 +1,7 @@
 {
   "pair": "USD/IDR-OTC",
   "market_type": "otc",
-  "last_updated": "2026-12-26 03:40:46",
+  "last_updated": "2026-12-26 07:48:13",
   "candles": [
     {
       "time": "06:15:00",
@@ -24,15 +24,6 @@
     {
       "time": "09:30:00",
       "timestamp": 1798169400,
-      "open": 18425.0,
-      "high": 18425.0,
-      "low": 18425.0,
-      "close": 18425.0,
-      "volume": 0
-    },
-    {
-      "time": "09:30:51",
-      "timestamp": 1798169451,
       "open": 18425.0,
       "high": 18425.0,
       "low": 18425.0,
