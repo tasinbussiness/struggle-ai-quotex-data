@@ -1,7 +1,7 @@
 {
   "pair": "USD/ARS-OTC",
   "market_type": "otc",
-  "last_updated": "2026-12-29 10:16:27",
+  "last_updated": "2026-12-29 18:48:41",
   "candles": [
     {
       "time": "07:51:00",
@@ -13,8 +13,26 @@
       "volume": 0
     },
     {
-      "time": "07:51:43",
-      "timestamp": 1798509103,
+      "time": "10:24:00",
+      "timestamp": 1798518240,
+      "open": 1629.0,
+      "high": 1629.0,
+      "low": 1629.0,
+      "close": 1629.0,
+      "volume": 0
+    },
+    {
+      "time": "10:57:00",
+      "timestamp": 1798520220,
+      "open": 1629.0,
+      "high": 1629.0,
+      "low": 1629.0,
+      "close": 1629.0,
+      "volume": 0
+    },
+    {
+      "time": "10:57:12",
+      "timestamp": 1798520232,
       "open": 1629.0,
       "high": 1629.0,
       "low": 1629.0,
