@@ -1,0 +1,386 @@
+{
+  "pair": "USD/ARS-OTC",
+  "market_type": "otc",
+  "last_updated": "2026-12-31 04:22:37",
+  "candles": [
+    {
+      "time": "07:52:00",
+      "timestamp": 1798595520,
+      "open": 1629.0,
+      "high": 1629.0,
+      "low": 1629.0,
+      "close": 1629.0,
+      "volume": 0
+    },
+    {
+      "time": "07:56:00",
+      "timestamp": 1798595760,
+      "open": 1629.0,
+      "high": 1629.0,
+      "low": 1629.0,
+      "close": 1629.0,
+      "volume": 0
+    },
+    {
+      "time": "08:12:00",
+      "timestamp": 1798596720,
+      "open": 1629.0,
+      "high": 1629.0,
+      "low": 1629.0,
+      "close": 1629.0,
+      "volume": 0
+    },
+    {
+      "time": "08:22:00",
+      "timestamp": 1798597320,
+      "open": 1629.0,
+      "high": 1629.0,
+      "low": 1629.0,
+      "close": 1629.0,
+      "volume": 0
+    },
+    {
+      "time": "08:25:00",
+      "timestamp": 1798597500,
+      "open": 1629.0,
+      "high": 1629.0,
+      "low": 1629.0,
+      "close": 1629.0,
+      "volume": 0
+    },
+    {
+      "time": "09:47:00",
+      "timestamp": 1798602420,
+      "open": 1629.0,
+      "high": 1629.0,
+      "low": 1629.0,
+      "close": 1629.0,
+      "volume": 0
+    },
+    {
+      "time": "10:04:00",
+      "timestamp": 1798603440,
+      "open": 1629.0,
+      "high": 1629.0,
+      "low": 1629.0,
+      "close": 1629.0,
+      "volume": 0
+    },
+    {
+      "time": "10:08:00",
+      "timestamp": 1798603680,
+      "open": 1629.0,
+      "high": 1629.0,
+      "low": 1629.0,
+      "close": 1629.0,
+      "volume": 0
+    },
+    {
+      "time": "10:35:00",
+      "timestamp": 1798605300,
+      "open": 1629.0,
+      "high": 1629.0,
+      "low": 1629.0,
+      "close": 1629.0,
+      "volume": 0
+    },
+    {
+      "time": "19:00:00",
+      "timestamp": 1798635600,
+      "open": 1629.0,
+      "high": 1629.0,
+      "low": 1629.0,
+      "close": 1629.0,
+      "volume": 0
+    },
+    {
+      "time": "19:05:00",
+      "timestamp": 1798635900,
+      "open": 1629.0,
+      "high": 1629.0,
+      "low": 1629.0,
+      "close": 1629.0,
+      "volume": 0
+    },
+    {
+      "time": "19:06:00",
+      "timestamp": 1798635960,
+      "open": 1627.0,
+      "high": 1627.0,
+      "low": 1627.0,
+      "close": 1627.0,
+      "volume": 0
+    },
+    {
+      "time": "19:11:00",
+      "timestamp": 1798636260,
+      "open": 1628.0,
+      "high": 1628.0,
+      "low": 1628.0,
+      "close": 1628.0,
+      "volume": 0
+    },
+    {
+      "time": "19:20:00",
+      "timestamp": 1798636800,
+      "open": 1628.0,
+      "high": 1628.0,
+      "low": 1628.0,
+      "close": 1628.0,
+      "volume": 0
+    },
+    {
+      "time": "19:44:00",
+      "timestamp": 1798638240,
+      "open": 1628.0,
+      "high": 1628.0,
+      "low": 1628.0,
+      "close": 1628.0,
+      "volume": 0
+    },
+    {
+      "time": "20:01:00",
+      "timestamp": 1798639260,
+      "open": 1627.0,
+      "high": 1627.0,
+      "low": 1627.0,
+      "close": 1627.0,
+      "volume": 0
+    },
+    {
+      "time": "20:02:00",
+      "timestamp": 1798639320,
+      "open": 1627.0,
+      "high": 1627.0,
+      "low": 1627.0,
+      "close": 1627.0,
+      "volume": 0
+    },
+    {
+      "time": "20:39:00",
+      "timestamp": 1798641540,
+      "open": 1627.0,
+      "high": 1627.0,
+      "low": 1627.0,
+      "close": 1627.0,
+      "volume": 0
+    },
+    {
+      "time": "20:54:00",
+      "timestamp": 1798642440,
+      "open": 1627.0,
+      "high": 1628.0,
+      "low": 1627.0,
+      "close": 1628.0,
+      "volume": 0
+    },
+    {
+      "time": "21:26:00",
+      "timestamp": 1798644360,
+      "open": 1628.0,
+      "high": 1628.0,
+      "low": 1628.0,
+      "close": 1628.0,
+      "volume": 0
+    },
+    {
+      "time": "21:36:00",
+      "timestamp": 1798644960,
+      "open": 1628.0,
+      "high": 1628.0,
+      "low": 1628.0,
+      "close": 1628.0,
+      "volume": 0
+    },
+    {
+      "time": "21:49:00",
+      "timestamp": 1798645740,
+      "open": 1629.0,
+      "high": 1629.0,
+      "low": 1629.0,
+      "close": 1629.0,
+      "volume": 0
+    },
+    {
+      "time": "21:52:00",
+      "timestamp": 1798645920,
+      "open": 1629.0,
+      "high": 1629.0,
+      "low": 1629.0,
+      "close": 1629.0,
+      "volume": 0
+    },
+    {
+      "time": "21:54:00",
+      "timestamp": 1798646040,
+      "open": 1629.0,
+      "high": 1629.0,
+      "low": 1629.0,
+      "close": 1629.0,
+      "volume": 0
+    },
+    {
+      "time": "21:57:00",
+      "timestamp": 1798646220,
+      "open": 1629.0,
+      "high": 1629.0,
+      "low": 1629.0,
+      "close": 1629.0,
+      "volume": 0
+    },
+    {
+      "time": "22:04:00",
+      "timestamp": 1798646640,
+      "open": 1629.0,
+      "high": 1629.0,
+      "low": 1629.0,
+      "close": 1629.0,
+      "volume": 0
+    },
+    {
+      "time": "22:31:00",
+      "timestamp": 1798648260,
+      "open": 1629.0,
+      "high": 1629.0,
+      "low": 1629.0,
+      "close": 1629.0,
+      "volume": 0
+    },
+    {
+      "time": "23:01:00",
+      "timestamp": 1798650060,
+      "open": 1628.0,
+      "high": 1628.0,
+      "low": 1628.0,
+      "close": 1628.0,
+      "volume": 0
+    },
+    {
+      "time": "23:43:00",
+      "timestamp": 1798652580,
+      "open": 1628.0,
+      "high": 1628.0,
+      "low": 1628.0,
+      "close": 1628.0,
+      "volume": 0
+    },
+    {
+      "time": "23:44:00",
+      "timestamp": 1798652640,
+      "open": 1628.0,
+      "high": 1628.0,
+      "low": 1628.0,
+      "close": 1628.0,
+      "volume": 0
+    },
+    {
+      "time": "23:55:00",
+      "timestamp": 1798653300,
+      "open": 1628.0,
+      "high": 1628.0,
+      "low": 1628.0,
+      "close": 1628.0,
+      "volume": 0
+    },
+    {
+      "time": "23:56:00",
+      "timestamp": 1798653360,
+      "open": 1628.0,
+      "high": 1628.0,
+      "low": 1628.0,
+      "close": 1628.0,
+      "volume": 0
+    },
+    {
+      "time": "23:58:00",
+      "timestamp": 1798653480,
+      "open": 1628.0,
+      "high": 1628.0,
+      "low": 1628.0,
+      "close": 1628.0,
+      "volume": 0
+    },
+    {
+      "time": "23:59:00",
+      "timestamp": 1798653540,
+      "open": 1628.0,
+      "high": 1628.0,
+      "low": 1628.0,
+      "close": 1628.0,
+      "volume": 0
+    },
+    {
+      "time": "00:00:00",
+      "timestamp": 1798653600,
+      "open": 1628.0,
+      "high": 1628.0,
+      "low": 1628.0,
+      "close": 1628.0,
+      "volume": 0
+    },
+    {
+      "time": "00:23:00",
+      "timestamp": 1798654980,
+      "open": 1628.0,
+      "high": 1628.0,
+      "low": 1628.0,
+      "close": 1628.0,
+      "volume": 0
+    },
+    {
+      "time": "00:55:00",
+      "timestamp": 1798656900,
+      "open": 1628.0,
+      "high": 1628.0,
+      "low": 1628.0,
+      "close": 1628.0,
+      "volume": 0
+    },
+    {
+      "time": "00:57:00",
+      "timestamp": 1798657020,
+      "open": 1628.0,
+      "high": 1628.0,
+      "low": 1628.0,
+      "close": 1628.0,
+      "volume": 0
+    },
+    {
+      "time": "01:02:00",
+      "timestamp": 1798657320,
+      "open": 1628.0,
+      "high": 1628.0,
+      "low": 1628.0,
+      "close": 1628.0,
+      "volume": 0
+    },
+    {
+      "time": "02:04:00",
+      "timestamp": 1798661040,
+      "open": 1628.0,
+      "high": 1628.0,
+      "low": 1628.0,
+      "close": 1628.0,
+      "volume": 0
+    },
+    {
+      "time": "03:26:00",
+      "timestamp": 1798665960,
+      "open": 1628.0,
+      "high": 1628.0,
+      "low": 1628.0,
+      "close": 1628.0,
+      "volume": 0
+    },
+    {
+      "time": "03:26:23",
+      "timestamp": 1798665983,
+      "open": 1628.0,
+      "high": 1628.0,
+      "low": 1628.0,
+      "close": 1628.0,
+      "volume": 0
+    }
+  ],
+  "note": "OTC simulated from real market data"
+}
